@@ -1,0 +1,36 @@
+# Compiled output
+dist/
+installer/
+
+# Dependencies
+node_modules/
+
+# Environment — NEVER commit real credentials
+.env
+
+# Logs
+logs/
+*.log
+
+# Local encrypted config (machine-specific)
+*.dat
+
+# OS artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Build artifacts
+*.tsbuildinfo
+
+# Electron builder cache
+.cache/
+
+# Update downloads
+src/updates/
